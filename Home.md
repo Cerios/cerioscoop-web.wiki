@@ -16,7 +16,7 @@ Whenever a new addition or modification is pushed to the Master branch, the foll
 The end result is here: http://130.211.61.150/cerioscoop-web
 
 (the image is also pushed to a Softlayer server via Docker Cloud; this is an alternative way of auto deploying
-Link is: http://cerioscoop-67ea93db.b932ba52.svc.dockerapp.io/cerioscoop-web/info.jsp
+Link is: http://cerioscoop-67ea93db.b932ba52.svc.dockerapp.io/cerioscoop-web
 )
 
 
