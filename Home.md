@@ -13,11 +13,13 @@ Whenever a new addition or modification is pushed to the Master branch, the foll
 1. travis will push the image to docker hub registry (see https://hub.docker.com/r/cerios/cerioscoop/)
 1. travis will patch a running server in Google Cloud Engine (via gcloud and kubectl scripts)
 
-The end result is here: ~~http://130.211.61.150/cerioscoop-web~~
-NOTE: because of reconfiguration of GCE, there is a change in ip-address: http://104.199.36.68/cerioscoop-web 
+The end result is here: ~~http://130.211.61.150/cerioscoop-web~~  NEW: http://104.199.36.68/cerioscoop-web
 
-~~(the image is also pushed to a Softlayer server via Docker Cloud; this is an alternative way of auto deploying
-Link is: http://cerioscoop-67ea93db.b932ba52.svc.dockerapp.io/cerioscoop-web) ~~  (removed; but still an easier way actually than GCE)
+NOTE: because of reconfiguration of GCE, the ip address has changed.  
+
+~~the image is also pushed to a Softlayer server via Docker Cloud; this is an alternative way of auto deploying
+Link is: http://cerioscoop-67ea93db.b932ba52.svc.dockerapp.io/cerioscoop-web~~  
+(removed; but still an easier way actually than GCE)
 
 
 You can see the version that is deployed by inspecting the manifest file. The page also gives info on the database.
